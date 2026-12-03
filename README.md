@@ -13,20 +13,19 @@
 [![Downloads (total)](https://cranlogs.r-pkg.org/badges/grand-total/RcppEigen?color=brightgreen)](https://www.r-pkg.org:443/pkg/RcppEigen)
 [![CRAN use](https://jangorecki.gitlab.io/rdeps/RcppEigen/CRAN_usage.svg?sanitize=true)](https://cran.r-project.org/package=RcppEigen)
 [![BioConductor use](https://jangorecki.gitlab.io/rdeps/RcppEigen/BioC_usage.svg?sanitize=true)](https://cran.r-project.org/package=RcppEigen)
-[![StackOverflow](https://img.shields.io/badge/stackoverflow-rcpp-orange.svg)](https://stackoverflow.com/questions/tagged/rcpp)
 [![JSS](https://img.shields.io/badge/JSS-10.18637%2Fjss.v052.i05-brightgreen)](https://doi.org/10.18637/jss.v052.i05)
 
 
 ### Synopsis
 
-[Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page) is a C++ template library for linear algebra:
+[Eigen](https://libeigen.gitlab.io/) is a C++ template library for linear algebra:
 matrices, vectors, numerical solvers and related algorithms.  It supports dense and sparse
 matrices on integer, floating point and complex numbers, decompositions of such matrices,
 and solutions of linear systems. Its performance on many algorithms is comparable with
 some of the best implementations based on `Lapack` and level-3 `BLAS`.
 
-RcppEigen provides an interface from R to and from [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page) by
-using the facilities offered by the [Rcpp](http://dirk.eddelbuettel.com/code/rcpp.html)
+RcppEigen provides an interface from R to and from [Eigen](https://libeigen.gitlab.io/) by
+using the facilities offered by the [Rcpp](https://dirk.eddelbuettel.com/code/rcpp.html)
 package for seamless R and C++ integration.
 
 ### Examples
@@ -63,8 +62,8 @@ post](https://gallery.rcpp.org/articles/eigen-eigenvalues/) for details.
 
 ### Status
 
-The package is mature and under active development, following the
-[Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page) release cycle.
+The package is mature and under acthttps://libeigen.gitlab.io/ive development, following the
+[Eigen](https://libeigen.gitlab.io/) release cycle.
 
 ### Documentation
 
